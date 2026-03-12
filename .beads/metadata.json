@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "server",
+  "dolt_database": "tessa_design_studio",
+  "project_id": "783e6ebd-fc52-4920-8597-9043da9a7c58"
+}
